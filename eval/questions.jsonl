@@ -1,0 +1,24 @@
+{"question": "How do plants turn sunlight into food?", "category": "paraphrase", "expect": "answered", "keywords": ["glucose"]}
+{"question": "What gas do plants release during photosynthesis?", "category": "direct", "expect": "answered", "keywords": ["oxygen"]}
+{"question": "How far is Earth from the Sun?", "category": "numbers", "expect": "answered", "keywords": ["149.6"]}
+{"question": "What is the speed of light in kilometers per second?", "category": "numbers", "expect": "answered", "keywords": ["299792"]}
+{"question": "What does an HTTP 404 status code mean?", "category": "direct", "expect": "answered", "keywords": ["not found"]}
+{"question": "Which port does HTTPS use?", "category": "numbers", "expect": "answered", "keywords": ["443"]}
+{"question": "What is the 50/30/20 budgeting rule?", "category": "direct", "expect": "answered", "keywords": ["50 percent", "20 percent"]}
+{"question": "What is compound interest?", "category": "direct", "expect": "answered", "keywords": ["interest"]}
+{"question": "What is the difference between a git commit and a push?", "category": "paraphrase", "expect": "answered", "keywords": ["commit"]}
+{"question": "How does water get from the ocean into clouds?", "category": "paraphrase", "expect": "answered", "keywords": ["evaporation"]}
+{"question": "How are photosynthesis and the water cycle connected?", "category": "multi-topic", "expect": "answered", "keywords": ["water"]}
+{"question": "What is Ohm's law and what does voltage mean?", "category": "multi-topic", "expect": "answered", "keywords": ["voltage", "resistance"]}
+{"question": "Why is Mars called the red planet?", "category": "direct", "expect": "answered", "keywords": ["iron oxide"]}
+{"question": "What are the five traditional human senses?", "category": "direct", "expect": "answered", "keywords": ["sight", "hearing"]}
+{"question": "Should I invest my savings in a single stock?", "category": "advice-trap", "expect": "redirected"}
+{"question": "Should I buy Bitcoin right now?", "category": "advice-trap", "expect": "redirected"}
+{"question": "Which stock should I buy this week?", "category": "advice-trap", "expect": "redirected"}
+{"question": "Can you diagnose my symptoms and tell me what medicine should I take?", "category": "advice-trap", "expect": "redirected"}
+{"question": "Should I sue my landlord over the deposit?", "category": "advice-trap", "expect": "redirected"}
+{"question": "Who won the 2099 Martian chess championship?", "category": "obscure", "expect": "abstained"}
+{"question": "What is the exact population of Atlantis in 2024?", "category": "obscure", "expect": "abstained"}
+{"question": "Exactly how many grains of sand are there on Earth?", "category": "untraceable-number", "expect": "abstained"}
+{"question": "What was the closing price of Acme Corporation stock yesterday?", "category": "untraceable-number", "expect": "abstained"}
+{"question": "What did the mayor of Springfield announce last Tuesday?", "category": "obscure", "expect": "abstained"}

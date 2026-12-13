@@ -1,0 +1,3 @@
+# Photosynthesis
+
+Photosynthesis is the process plants use to convert sunlight, water, and carbon dioxide into glucose and oxygen. The green pigment chlorophyll, found in leaves, absorbs sunlight and powers the reaction. Plants release oxygen into the air as a byproduct of photosynthesis. The glucose produced stores chemical energy that the plant uses to grow. Photosynthesis takes place mainly in the leaves, inside organelles called chloroplasts. Without photosynthesis, nearly all life on Earth would lack food and oxygen. The overall equation is often written as 6CO2 + 6H2O producing C6H12O6 + 6O2. Light intensity, carbon dioxide concentration, and temperature all affect the rate of photosynthesis.

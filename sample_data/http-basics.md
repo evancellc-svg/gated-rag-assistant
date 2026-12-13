@@ -1,0 +1,3 @@
+# HTTP Basics
+
+HTTP is the protocol web browsers use to request pages from servers. A browser sends a request and the server replies with a status code and content. Status code 200 means the request succeeded. Status code 404 means the requested page was not found on the server. Status code 500 means the server encountered an internal error. Plain HTTP traffic normally uses port 80, while encrypted HTTPS traffic uses port 443. The GET method retrieves a resource, and the POST method submits data to a server. HTTPS encrypts traffic with TLS so that passwords and other data are protected in transit.

@@ -1,0 +1,3 @@
+# Budgeting Basics
+
+A budget is a plan that assigns income to spending, saving, and debt payments. One common guideline is the 50/30/20 rule: 50 percent of after-tax income for needs, 30 percent for wants, and 20 percent for saving and debt repayment. An emergency fund is savings set aside for unexpected expenses, often described as covering 3 to 6 months of essential costs. Compound interest means earning interest on both the original amount and previously earned interest, so savings can grow faster over long periods. Diversification means spreading investments across different assets so that one poor performer does not determine the whole outcome. An index fund is a fund that tracks a market index instead of picking individual securities.

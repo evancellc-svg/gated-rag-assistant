@@ -1,0 +1,3 @@
+# Git Basics
+
+Git is a version control system that records snapshots of a project over time. A commit saves a snapshot of staged changes with a message describing them. The staging area lets you choose which changes go into the next commit. A branch is a separate line of development, and merging combines changes from one branch into another. Pushing uploads local commits to a remote repository, while pulling downloads and integrates remote changes. A clone creates a local copy of a remote repository, including its history. Git records who made each commit and when, which makes it possible to audit or revert changes later.

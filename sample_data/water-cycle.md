@@ -1,0 +1,3 @@
+# The Water Cycle
+
+The water cycle describes how water moves between the oceans, the atmosphere, and the land. About 96.5 percent of Earth's water is in the oceans. Evaporation turns liquid water from oceans, lakes, and rivers into water vapor. Plants also release water vapor from their leaves through transpiration. Water vapor cools and condenses into clouds, then falls back as precipitation such as rain or snow. Precipitation that soaks into the ground becomes groundwater, while the rest runs off into streams and rivers. The sun provides the energy that drives evaporation and keeps the water cycle moving.
